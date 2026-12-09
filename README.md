@@ -1,6 +1,6 @@
 # hdmi
 
-[English](./README.md) | [Français](./README_fr.md) | [Help translate](https://github.com/hdl-util/hdmi/issues/11)
+[English](./README.md) | [Français](./README_fr.md) | [简体中文](./README_zh-CN.md) | [Help translate](https://github.com/hdl-util/hdmi/issues/11)
 
 ![hdmi](https://github.com/hdl-util/hdmi/workflows/hdmi/badge.svg)
 
